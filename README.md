@@ -28,56 +28,56 @@ I have worked on both **personal projects and real-world production applications
 
 # 🛠️ Tech Stack
 
-<div align="center">
+### Backend Development
 
-## 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel" height="45"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=php,js,html,css,ruby" />
+**PHP · Laravel · REST APIs · MVC · OOP · Laravel Sanctum**
 
-<br><br>
+---
 
-## 🚀 Backend & Frameworks
+### Database
 
-<img src="https://skillicons.dev/icons?i=laravel,php" />
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" height="45"/>
+</p>
 
-<br><br>
+**MySQL · SQL · Database Design · Relationships · Query Optimization**
 
-## 🗄️ Databases
+---
 
-<img src="https://skillicons.dev/icons?i=mysql" />
+### Frontend
 
-<br><br>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind" height="45"/>
+</p>
 
-## 🎨 Frontend
+**HTML · CSS · JavaScript · Tailwind CSS · Blade · Vite**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,tailwind" />
+---
 
-<br><br>
+### Development Tools
 
-## 🔧 Development & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,composer" height="45"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=git,github,composer,vite" />
+**Git · GitHub · Composer**
 
-<br><br>
+---
 
-## 🔌 Backend Technologies
+### APIs & Services
 
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
-![MVC](https://img.shields.io/badge/MVC-Architecture-6C757D?style=for-the-badge)
-![OOP](https://img.shields.io/badge/OOP-Object_Oriented_Programming-7952B3?style=for-the-badge)
-![Laravel Sanctum](https://img.shields.io/badge/Laravel_Sanctum-Authentication-FF2D20?style=for-the-badge)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)
-![FCM](https://img.shields.io/badge/FCM-Push_Notifications-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)
+**RESTful APIs · Firebase · Firebase Cloud Messaging (FCM) · Authentication · Authorization**
 
-<br><br>
+---
 
-## 📦 Other Technologies
+### Architecture & Practices
 
-![Blade](https://img.shields.io/badge/Blade-Template_Engine-FF2D20?style=for-the-badge\&logo=laravel\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Database_Querying-4479A1?style=for-the-badge)
+**MVC · OOP · Feature-Based Architecture · CRUD · Validation · Business Logic · Database Relationships**
 
-</div>
 
 ---
 
