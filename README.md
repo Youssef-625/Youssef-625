@@ -4,12 +4,13 @@
 
 ### Backend Developer • PHP & Laravel
 
-I build **web applications, REST APIs, and business systems**
-with a focus on clean architecture, databases, and scalable backend development.
+I build **web applications, REST APIs, and business systems** with a focus on clean architecture, database design, and reliable backend development.
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Youssef--625-181717?style=for-the-badge\&logo=github)](https://github.com/Youssef-625)
+<a href="https://github.com/Youssef-625">
+<img src="https://img.shields.io/badge/GitHub-Youssef--625-181717?style=for-the-badge&logo=github" />
+</a>
 
 </div>
 
@@ -17,48 +18,64 @@ with a focus on clean architecture, databases, and scalable backend development.
 
 ## 🧑‍💻 About Me
 
-I'm a **Backend Developer** focused primarily on **PHP and Laravel**.
+I'm a **Backend Developer** specializing in **PHP and Laravel**.
 
-I enjoy building systems from the backend up — designing databases, developing APIs, implementing business logic, and connecting everything into reliable applications.
+I enjoy turning business requirements into reliable applications — from database design and backend architecture to APIs, authentication, business logic, and admin systems.
 
-My main areas of interest are:
-
-* 🏗️ Backend Architecture
-* 🔌 REST API Development
-* 🗄️ Database Design
-* 🔐 Authentication & Authorization
-* ⚙️ Business Logic & ERP Systems
-* 🚀 Production Applications
+I have worked on both **personal projects and real-world production applications**, including corporate websites and backend infrastructure for mobile applications.
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
 <div align="center">
 
-### Backend
+## 💻 Programming Languages
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge\&logo=laravel\&logoColor=white)
+<img src="https://skillicons.dev/icons?i=php,js,html,css,ruby" />
 
-### Database
+<br><br>
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge\&logo=postgresql\&logoColor=white)
+## 🚀 Backend & Frameworks
 
-### Frontend
+<img src="https://skillicons.dev/icons?i=laravel,php" />
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-![Blade](https://img.shields.io/badge/Blade-FF2D20?style=for-the-badge\&logo=laravel\&logoColor=white)
+<br><br>
 
-### Tools
+## 🗄️ Databases
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge\&logo=composer\&logoColor=white)
+<img src="https://skillicons.dev/icons?i=mysql" />
+
+<br><br>
+
+## 🎨 Frontend
+
+<img src="https://skillicons.dev/icons?i=html,css,js,tailwind" />
+
+<br><br>
+
+## 🔧 Development & Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,composer,vite" />
+
+<br><br>
+
+## 🔌 Backend Technologies
+
+![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
+![MVC](https://img.shields.io/badge/MVC-Architecture-6C757D?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OOP-Object_Oriented_Programming-7952B3?style=for-the-badge)
+![Laravel Sanctum](https://img.shields.io/badge/Laravel_Sanctum-Authentication-FF2D20?style=for-the-badge)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)
+![FCM](https://img.shields.io/badge/FCM-Push_Notifications-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)
+
+<br><br>
+
+## 📦 Other Technologies
+
+![Blade](https://img.shields.io/badge/Blade-Template_Engine-FF2D20?style=for-the-badge\&logo=laravel\&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Database_Querying-4479A1?style=for-the-badge)
 
 </div>
 
@@ -66,89 +83,136 @@ My main areas of interest are:
 
 # 💼 Professional Work
 
-### 🏢 Saudi Gulf Group
+## 📱 Glus Family
 
-**Corporate Website**
+### Backend & API Development
 
-A production corporate website developed for Saudi Gulf Group, featuring company information, services, projects, news, contact management, and a company network.
+Backend and API development for the **Glus Family** mobile application.
 
-**Role:** Backend Developer
+The platform provides services including **home cleaning, products, maintenance, events, and other services**.
 
-**Technologies:** `PHP` `Laravel` `MySQL` `Blade` `Tailwind CSS`
+**My Role**
 
-<p>
-<a href="https://www.sg-egypt.com/">
-<img src="https://img.shields.io/badge/🌐_Visit_Website-000000?style=for-the-badge">
-</a>
-</p>
+> Backend Developer
 
----
+**Technologies**
 
-### 💻 Corbits
+`PHP` `Laravel` `REST API` `MySQL` `Firebase` `FCM` `Laravel Sanctum`
 
-**Software Solutions Company Website**
+I worked on the **backend and API infrastructure** of the application and was not responsible for the mobile application itself.
 
-A production website developed for Corbits, showcasing its services, projects, company information, and digital presence.
+<br>
 
-**Role:** Backend Developer
-
-**Technologies:** `PHP` `Laravel` `MySQL` `Blade`
-
-<p>
-<a href="https://corbits.tech/">
-<img src="https://img.shields.io/badge/🌐_Visit_Website-000000?style=for-the-badge">
-</a>
-</p>
-
----
-
-### 📱 Glus Family
-
-**Backend & API Development**
-
-Backend and API development for the Glus Family mobile application, supporting services such as home cleaning, products, maintenance, events, and more.
-
-**Role:** Backend Developer
-
-**Technologies:** `PHP` `Laravel` `REST API` `MySQL` `Firebase`
-
-> I worked on the **backend/API infrastructure** of the application, not the mobile application itself.
-
-<p>
 <a href="https://play.google.com/store/apps/details?id=com.sgegypt.glus">
-<img src="https://img.shields.io/badge/▶_Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white">
+<img src="https://img.shields.io/badge/▶_View_on_Google_Play-414141?style=for-the-badge&logo=googleplay&logoColor=white" />
 </a>
-</p>
+
+---
+
+## 🏢 Saudi Gulf Group
+
+### Corporate Website
+
+A production corporate website developed for **Saudi Gulf Group**, featuring company information, services, projects, news, contact management, and a corporate network.
+
+**My Role**
+
+> Backend Developer
+
+**Technologies**
+
+`PHP` `Laravel` `MySQL` `Blade` `Tailwind CSS` `JavaScript`
+
+<br>
+
+<a href="https://www.sg-egypt.com/">
+<img src="https://img.shields.io/badge/🌐_Visit_Website-000000?style=for-the-badge" />
+</a>
+
+---
+
+## 💻 Corbits
+
+### Software Solutions Company Website
+
+A production website developed for **Corbits**, showcasing its services, projects, company information, and digital presence.
+
+**My Role**
+
+> Backend Developer
+
+**Technologies**
+
+`PHP` `Laravel` `MySQL` `Blade` `Tailwind CSS` `JavaScript`
+
+<br>
+
+<a href="https://corbits.tech/">
+<img src="https://img.shields.io/badge/🌐_Visit_Website-000000?style=for-the-badge" />
+</a>
 
 ---
 
 # 🚀 Personal Projects
 
-### 🛒 TechBazaar
+## 🛒 TechBazaar
 
-E-commerce platform built with Laravel and MySQL.
+### E-Commerce Platform
 
-**Focus:** Products • Orders • Authentication • Database Relationships
+E-commerce platform built with **Laravel and MySQL**.
 
----
+**Focus**
 
-### 💼 Pixel Positions
-
-Job board application built with Laravel.
-
-**Focus:** Job Listings • Authentication • CRUD • Database Design
+`Products` `Orders` `Authentication` `CRUD` `Database Relationships` `MVC`
 
 ---
 
-### ✍️ BlogApp
+## 💼 Pixel Positions
 
-Blog platform demonstrating Laravel fundamentals and backend architecture.
+### Job Board
 
-**Focus:** Authentication • CRUD • Relationships • MVC
+Job board application built with **Laravel**.
+
+**Focus**
+
+`Job Listings` `Authentication` `CRUD` `Database Design` `MVC`
 
 ---
 
-# 📊 GitHub
+## ✍️ BlogApp
+
+### Blog Platform
+
+Blog platform built to practice and demonstrate Laravel backend development.
+
+**Focus**
+
+`Authentication` `CRUD` `Database Relationships` `MVC` `Blade`
+
+---
+
+# 🧠 What I Work With
+
+<div align="center">
+
+| Area               | Technologies                                       |
+| ------------------ | -------------------------------------------------- |
+| **Languages**      | PHP • JavaScript • HTML • CSS • Ruby               |
+| **Backend**        | Laravel • REST APIs • MVC • OOP                    |
+| **Authentication** | Laravel Sanctum • Sessions                         |
+| **Database**       | MySQL • SQL • Database Design                      |
+| **Frontend**       | Blade • Tailwind CSS • JavaScript                  |
+| **APIs**           | RESTful API Development                            |
+| **Notifications**  | Firebase Cloud Messaging                           |
+| **Tools**          | Git • GitHub • Composer • Vite                     |
+| **Architecture**   | MVC • Feature-Based Architecture                   |
+| **Development**    | CRUD • Business Logic • Validation • Authorization |
+
+</div>
+
+---
+
+# 📊 GitHub Activity
 
 <div align="center">
 
@@ -164,25 +228,24 @@ Blog platform demonstrating Laravel fundamentals and backend architecture.
 
 I'm continuously improving my skills in:
 
-`Backend Engineering` • `Laravel` • `Software Architecture` • `Database Design` • `REST APIs`
-
-and building **real-world production systems**.
+**Backend Engineering**
+**Laravel & PHP**
+**Software Architecture**
+**Database Design**
+**REST API Development**
+**Production Systems**
 
 ---
 
-## 📫 Let's Connect
+# 📫 Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/Youssef-625">
-<img src="https://img.shields.io/badge/GitHub-Youssef--625-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/GitHub-Youssef--625-181717?style=for-the-badge&logo=github" />
 </a>
 
-<!-- Add your LinkedIn here -->
-
-<!-- <a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin">
-</a> -->
+<!-- Add LinkedIn -->
 
 </div>
 
