@@ -151,6 +151,19 @@ A production website developed for **Corbits**, showcasing its services, project
 
 # 🚀 Personal Projects
 
+## 🏫 SMS — School Management System
+
+### Full-Scale School Management Platform
+
+A large-scale school management system designed to manage academic and administrative operations through a centralized platform.
+
+The system covers multiple areas of school management, including students, teachers, classes, academic data, administration, and related workflows.
+
+**Focus:**
+`Laravel` · `PHP` · `MySQL` · `MVC` · `Authentication` · `Authorization` · `Business Logic` · `Database Relationships` · `CRUD` · `Admin Panel`
+
+---
+
 ## 🛒 TechBazaar
 
 ### E-Commerce Platform
